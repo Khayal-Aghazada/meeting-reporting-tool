@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard{% endblock %}
+{% block page_title %}Dashboard{% endblock %}
+
+{% block content %}
+<div class="stats-grid stats-grid-5">
+    <div class="stat-card"><div id="totalMeetingsCard"></div></div>
+    <div class="stat-card"><div id="upcomingMeetingsCard"></div></div>
+    <div class="stat-card"><div id="openTasksCard"></div></div>
+    <div class="stat-card"><div id="overdueTasksCard"></div></div>
+    <div class="stat-card"><div id="completedTasksCard"></div></div>
+</div>
+
+<div class="dashboard-two-col">
+    <div class="panel-card">
+        <div class="panel-header">
+            <h2>Meetings by Type</h2>
+        </div>
+        <div id="meetingTypesChart"></div>
+    </div>
+
+    <div class="panel-card">
+        <div class="panel-header">
+            <h2>Task Filters</h2>
+        </div>
+
+        <div class="filter-grid">
+            <div>
+                <label class="filter-label">Project</label>
+                <div id="projectFilter"></div>
+            </div>
+            <div>
+                <label class="filter-label">Meeting Type</label>
+                <div id="meetingTypeFilter"></div>
+            </div>
+            <div>
+                <label class="filter-label">Status</label>
+                <div id="statusFilter"></div>
+            </div>
+            <div class="filter-actions">
+                <div id="clearFiltersBtn"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="panel-card">
+    <div class="panel-header">
+        <h2>Meetings Overview</h2>
+    </div>
+    <div id="meetingsGrid"></div>
+</div>
+
+<div class="panel-card">
+    <div class="panel-header">
+        <h2>Task Overview</h2>
+    </div>
+    <div id="tasksGrid"></div>
+</div>
+
+<script>
+window.dashboardStats = {
+    totalMeetings: {{ total_meetings }},
+    upcomingMeetings: {{ upcoming_meetings }},
+    openTasks: {{ open_tasks }},
+    overdueTasks: {{ overdue_tasks }},
+    completedTasks: {{ completed_tasks }}
+};
+</script>
+
+<script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+{% endblock %}

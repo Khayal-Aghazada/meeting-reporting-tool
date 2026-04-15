@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block title %}Create Meeting{% endblock %}
+{% block page_title %}Create Meeting{% endblock %}
+
+{% block content %}
+<div class="panel-card">
+    <div class="panel-header">
+        <h2>New Meeting</h2>
+    </div>
+
+    <div id="meetingForm"></div>
+
+    <div class="form-actions">
+        <div id="saveMeetingBtn"></div>
+    </div>
+</div>
+
+<script src="{{ url_for('static', filename='js/create_meeting.js') }}"></script>
+{% endblock %}

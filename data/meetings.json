@@ -1,0 +1,405 @@
+[
+    {
+        "id": 1,
+        "title": "EV Charging Rollout Weekly Sync",
+        "date": "2026-04-10",
+        "meeting_type": "Weekly Sync",
+        "project_name": "EV Charging Expansion",
+        "participants": [
+            "Project Manager",
+            "Operations Lead",
+            "Developer"
+        ],
+        "stakeholders": [
+            "City Partner",
+            "Energy Provider"
+        ],
+        "agenda": "Progress update, site readiness, installation delays",
+        "notes": "2 locations delayed due to permit issues. Hardware delivered for 3 sites.",
+        "decisions": "Proceed with installations where permits are approved.",
+        "action_items": [
+            {
+                "id": 1776277230640,
+                "task": "Follow up on permits",
+                "owner": "Project Manager",
+                "deadline": "2026-04-12",
+                "status": "In Progress"
+            },
+            {
+                "id": 1776277230641,
+                "task": "Schedule installations",
+                "owner": "Operations Lead",
+                "deadline": "2026-04-15",
+                "status": "Open"
+            }
+        ],
+        "created_at": "2026-04-09 10:00:00"
+    },
+    {
+        "id": 2,
+        "title": "Sprint Planning – Reporting Module",
+        "date": "2026-04-11",
+        "meeting_type": "Sprint Planning",
+        "project_name": "Reporting System",
+        "participants": [
+            "Developer",
+            "QA Engineer"
+        ],
+        "stakeholders": [
+            "Product Owner"
+        ],
+        "agenda": "Define sprint scope and tasks",
+        "notes": "Focus on Excel export and dashboard improvements.",
+        "decisions": "Prioritize export and filters.",
+        "action_items": [
+            {
+                "task": "Implement Excel export",
+                "owner": "Developer",
+                "deadline": "2026-04-18",
+                "status": "In Progress"
+            },
+            {
+                "task": "Write test cases",
+                "owner": "QA Engineer",
+                "deadline": "2026-04-19",
+                "status": "Open"
+            }
+        ],
+        "created_at": "2026-04-10 11:00:00"
+    },
+    {
+        "id": 3,
+        "title": "Stakeholder Update – Vienna Expansion",
+        "date": "2026-04-12",
+        "meeting_type": "Stakeholder Update",
+        "project_name": "Vienna Expansion",
+        "participants": [
+            "Project Manager"
+        ],
+        "stakeholders": [
+            "City Authority",
+            "Finance Team"
+        ],
+        "agenda": "Budget and timeline discussion",
+        "notes": "Budget approved. Timeline slightly extended.",
+        "decisions": "Increase budget for logistics.",
+        "action_items": [
+            {
+                "task": "Update financial report",
+                "owner": "Finance Team",
+                "deadline": "2026-04-14",
+                "status": "Done"
+            }
+        ],
+        "created_at": "2026-04-11 09:30:00"
+    },
+    {
+        "id": 4,
+        "title": "Infrastructure Planning Meeting",
+        "date": "2026-04-08",
+        "meeting_type": "Project Review",
+        "project_name": "Infrastructure Setup",
+        "participants": [
+            "Operations Lead",
+            "Engineer"
+        ],
+        "stakeholders": [
+            "External Vendor"
+        ],
+        "agenda": "Network setup and equipment",
+        "notes": "Network latency issues identified.",
+        "decisions": "Replace router at key location.",
+        "action_items": [
+            {
+                "task": "Order new router",
+                "owner": "Operations Lead",
+                "deadline": "2026-04-09",
+                "status": "Done"
+            },
+            {
+                "task": "Test network again",
+                "owner": "Engineer",
+                "deadline": "2026-04-11",
+                "status": "In Progress"
+            }
+        ],
+        "created_at": "2026-04-07 14:00:00"
+    },
+    {
+        "id": 5,
+        "title": "Partner Integration Review",
+        "date": "2026-04-07",
+        "meeting_type": "Project Review",
+        "project_name": "Integration Platform",
+        "participants": [
+            "Developer"
+        ],
+        "stakeholders": [
+            "Partner API Team"
+        ],
+        "agenda": "API integration issues",
+        "notes": "Authentication failing intermittently.",
+        "decisions": "Switch to new API endpoint.",
+        "action_items": [
+            {
+                "task": "Update API config",
+                "owner": "Developer",
+                "deadline": "2026-04-10",
+                "status": "Done"
+            }
+        ],
+        "created_at": "2026-04-06 16:00:00"
+    },
+    {
+        "id": 6,
+        "title": "Retrospective – Sprint 3",
+        "date": "2026-04-05",
+        "meeting_type": "Retrospective",
+        "project_name": "Reporting System",
+        "participants": [
+            "Developer",
+            "QA Engineer"
+        ],
+        "stakeholders": [
+            "Product Owner"
+        ],
+        "agenda": "Review sprint performance",
+        "notes": "Testing phase delayed tasks.",
+        "decisions": "Improve QA communication.",
+        "action_items": [
+            {
+                "task": "Define QA checklist",
+                "owner": "QA Engineer",
+                "deadline": "2026-04-10",
+                "status": "Done"
+            }
+        ],
+        "created_at": "2026-04-04 10:00:00"
+    },
+    {
+        "id": 7,
+        "title": "Weekly Sync – Graz Deployment",
+        "date": "2026-04-13",
+        "meeting_type": "Weekly Sync",
+        "project_name": "Graz Deployment",
+        "participants": [
+            "Operations Lead"
+        ],
+        "stakeholders": [
+            "City Partner"
+        ],
+        "agenda": "Deployment progress",
+        "notes": "All hardware installed.",
+        "decisions": "Start testing phase.",
+        "action_items": [
+            {
+                "id": 1776277935441,
+                "task": "Run system tests",
+                "owner": "Engineer",
+                "deadline": "2026-04-15",
+                "status": "Open"
+            }
+        ],
+        "created_at": "2026-04-12 10:00:00"
+    },
+    {
+        "id": 8,
+        "title": "Sprint Planning – Backend Improvements",
+        "date": "2026-04-14",
+        "meeting_type": "Sprint Planning",
+        "project_name": "Backend System",
+        "participants": [
+            "Developer"
+        ],
+        "stakeholders": [
+            "Tech Lead"
+        ],
+        "agenda": "Plan backend refactoring",
+        "notes": "Focus on performance optimization.",
+        "decisions": "Reduce DB calls.",
+        "action_items": [
+            {
+                "task": "Optimize queries",
+                "owner": "Developer",
+                "deadline": "2026-04-20",
+                "status": "In Progress"
+            }
+        ],
+        "created_at": "2026-04-13 11:00:00"
+    },
+    {
+        "id": 9,
+        "title": "Client Demo Preparation",
+        "date": "2026-04-15",
+        "meeting_type": "Project Review",
+        "project_name": "Demo System",
+        "participants": [
+            "Project Manager"
+        ],
+        "stakeholders": [
+            "Client"
+        ],
+        "agenda": "Prepare demo features",
+        "notes": "UI improvements required.",
+        "decisions": "Simplify dashboard.",
+        "action_items": [
+            {
+                "task": "Polish UI",
+                "owner": "Developer",
+                "deadline": "2026-04-16",
+                "status": "Open"
+            }
+        ],
+        "created_at": "2026-04-14 12:00:00"
+    },
+    {
+        "id": 10,
+        "title": "Security Review Meeting",
+        "date": "2026-04-06",
+        "meeting_type": "Project Review",
+        "project_name": "Security Upgrade",
+        "participants": [
+            "Security Engineer"
+        ],
+        "stakeholders": [
+            "Compliance Team"
+        ],
+        "agenda": "Security vulnerabilities",
+        "notes": "Minor vulnerabilities found.",
+        "decisions": "Patch immediately.",
+        "action_items": [
+            {
+                "task": "Fix vulnerabilities",
+                "owner": "Security Engineer",
+                "deadline": "2026-04-07",
+                "status": "Done"
+            }
+        ],
+        "created_at": "2026-04-05 09:00:00"
+    },
+    {
+        "id": 11,
+        "title": "Operations Sync",
+        "date": "2026-04-16",
+        "meeting_type": "Weekly Sync",
+        "project_name": "Operations",
+        "participants": [
+            "Operations Lead"
+        ],
+        "stakeholders": [
+            "Management"
+        ],
+        "agenda": "Operational issues",
+        "notes": "Delay in supply chain.",
+        "decisions": "Find alternative supplier.",
+        "action_items": [
+            {
+                "task": "Contact suppliers",
+                "owner": "Operations Lead",
+                "deadline": "2026-04-18",
+                "status": "In Progress"
+            }
+        ],
+        "created_at": "2026-04-15 10:00:00"
+    },
+    {
+        "id": 12,
+        "title": "QA Testing Meeting",
+        "date": "2026-04-09",
+        "meeting_type": "Project Review",
+        "project_name": "QA System",
+        "participants": [
+            "QA Engineer"
+        ],
+        "stakeholders": [
+            "Developer"
+        ],
+        "agenda": "Test results",
+        "notes": "2 critical bugs found.",
+        "decisions": "Fix before release.",
+        "action_items": [
+            {
+                "task": "Fix bugs",
+                "owner": "Developer",
+                "deadline": "2026-04-10",
+                "status": "Done"
+            }
+        ],
+        "created_at": "2026-04-08 13:00:00"
+    },
+    {
+        "id": 13,
+        "title": "Budget Planning",
+        "date": "2026-04-17",
+        "meeting_type": "Stakeholder Update",
+        "project_name": "Finance",
+        "participants": [
+            "Finance Team"
+        ],
+        "stakeholders": [
+            "Management"
+        ],
+        "agenda": "Budget allocation",
+        "notes": "Increase IT budget.",
+        "decisions": "Approve increase.",
+        "action_items": [
+            {
+                "task": "Update budget sheet",
+                "owner": "Finance Team",
+                "deadline": "2026-04-18",
+                "status": "Open"
+            }
+        ],
+        "created_at": "2026-04-16 09:00:00"
+    },
+    {
+        "id": 14,
+        "title": "Deployment Review",
+        "date": "2026-04-03",
+        "meeting_type": "Project Review",
+        "project_name": "Deployment",
+        "participants": [
+            "Engineer"
+        ],
+        "stakeholders": [
+            "Operations"
+        ],
+        "agenda": "Deployment issues",
+        "notes": "Minor downtime occurred.",
+        "decisions": "Improve monitoring.",
+        "action_items": [
+            {
+                "task": "Add monitoring alerts",
+                "owner": "Engineer",
+                "deadline": "2026-04-05",
+                "status": "Done"
+            }
+        ],
+        "created_at": "2026-04-02 15:00:00"
+    },
+    {
+        "id": 15,
+        "title": "Final Review Meeting",
+        "date": "2026-04-18",
+        "meeting_type": "Project Review",
+        "project_name": "Final Phase",
+        "participants": [
+            "Project Manager"
+        ],
+        "stakeholders": [
+            "Client"
+        ],
+        "agenda": "Final checks",
+        "notes": "All features completed.",
+        "decisions": "Ready for launch.",
+        "action_items": [
+            {
+                "task": "Prepare launch",
+                "owner": "Project Manager",
+                "deadline": "2026-04-20",
+                "status": "Open"
+            }
+        ],
+        "created_at": "2026-04-17 10:00:00"
+    }
+]

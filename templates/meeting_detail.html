@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+
+{% block title %}Meeting Details{% endblock %}
+{% block page_title %}Meeting Details{% endblock %}
+
+{% block content %}
+<div class="detail-page">
+    <div class="panel-card">
+        <div class="detail-header">
+            <div>
+                <h2 id="meetingTitle">Meeting</h2>
+                <p class="detail-subtitle">Structured meeting documentation and reporting</p>
+            </div>
+            <div class="detail-header-actions">
+                <div id="saveBtn"></div>
+                <div id="exportPdfBtn"></div>
+                <div id="exportExcelBtn"></div>
+            </div>
+        </div>
+
+        <div id="meetingInfo"></div>
+    </div>
+
+    <div class="detail-grid">
+        <div class="panel-card">
+            <div class="panel-header">
+                <h3>Notes</h3>
+            </div>
+            <div id="notesEditor"></div>
+        </div>
+
+        <div class="panel-card">
+            <div class="panel-header">
+                <h3>Decisions</h3>
+            </div>
+            <div id="decisionsEditor"></div>
+        </div>
+    </div>
+
+    <div class="panel-card">
+        <div class="panel-header">
+            <h3>Action Items</h3>
+        </div>
+        <div id="actionItemsGrid"></div>
+    </div>
+</div>
+
+<script>
+const MEETING_ID = {{ meeting_id }};
+</script>
+<script src="{{ url_for('static', filename='js/meeting_detail.js') }}"></script>
+{% endblock %}
