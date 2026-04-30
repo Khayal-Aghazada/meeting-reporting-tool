@@ -1,4 +1,4 @@
-# Meeting Reporting & Documentation Tool
+# Meeting Reporting and Documentation Tool
 
 A lightweight web-based tool for documenting meetings, tracking action
 items, and generating structured reports.
